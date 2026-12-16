@@ -12,3 +12,6 @@ test-results
 playwright-report
 /stub/
 .claude
+/CLAUDE.md
+/AGENTS.md
+/.test-summary.json
